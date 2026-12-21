@@ -1,0 +1,1745 @@
+/* ==========================================
+   EL RINCONCITO DE LOS OSITOS
+========================================== */
+
+/* CONFIGURACIÓN GENERAL */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html,
+body {
+    width: 100%;
+    min-height: 100%;
+}
+
+body {
+    min-height: 100vh;
+
+    background: linear-gradient(
+        135deg,
+        #fff0f5,
+        #ffe4ec,
+        #f8d7e8
+    );
+
+    font-family: Georgia, serif;
+}
+
+/* ==========================================
+   CONTENEDOR
+========================================== */
+
+.contenedor {
+    width: 100%;
+    min-height: 100vh;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    padding: 35px 20px;
+}
+
+/* ==========================================
+   ESTRUCTURA DEL LIBRO
+========================================== */
+
+.libro {
+    width: 350px;
+    height: 480px;
+
+    position: relative;
+    flex-shrink: 0;
+
+    perspective: 1800px;
+
+    border-radius: 8px 20px 20px 8px;
+
+    box-shadow:
+        8px 8px 0 #3b2415,
+        15px 15px 25px rgba(0, 0, 0, 0.35);
+
+    transition: transform 1.5s ease-in-out;
+}
+
+/* Al abrir, centramos las dos mitades */
+
+.libro.abierto {
+    transform: translateX(50%);
+}
+
+/* ==========================================
+   CUBIERTA GIRATORIA
+========================================== */
+
+.cubierta {
+    position: absolute;
+
+    top: 0;
+    left: 0;
+
+    width: 100%;
+    height: 100%;
+
+    transform-origin: left center;
+    transform-style: preserve-3d;
+
+    transform: rotateY(0deg);
+
+    transition: transform 1.5s ease-in-out;
+
+    z-index: 10;
+}
+
+/* Estado abierto */
+
+.libro.abierto .cubierta {
+    transform: rotateY(-180deg);
+}
+
+/* ==========================================
+   CARAS DE LA CUBIERTA
+========================================== */
+
+.portada,
+.interior-portada {
+    position: absolute;
+
+    top: 0;
+    left: 0;
+
+    width: 100%;
+    height: 100%;
+
+    backface-visibility: hidden;
+    -webkit-backface-visibility: hidden;
+
+    overflow: hidden;
+}
+
+/* ==========================================
+   PORTADA EXTERIOR
+========================================== */
+
+.portada {
+    background:
+        repeating-linear-gradient(
+            35deg,
+            transparent 0px,
+            rgba(255, 230, 170, 0.025) 2px,
+            transparent 4px
+        ),
+
+        repeating-linear-gradient(
+            120deg,
+            transparent 0px,
+            rgba(30, 15, 5, 0.035) 3px,
+            transparent 6px
+        ),
+
+        linear-gradient(
+            135deg,
+            #6b4226,
+            #8b5a35 35%,
+            #754629 65%,
+            #4a2c1b
+        );
+
+    border: 5px solid #4a2c1b;
+
+    border-radius: 8px 20px 20px 8px;
+
+    cursor: pointer;
+
+    box-shadow:
+        inset 8px 0 15px rgba(0, 0, 0, 0.3),
+        inset -3px 0 10px rgba(255, 215, 150, 0.15);
+}
+
+/* Marco dorado */
+
+.portada::before {
+    content: "";
+
+    position: absolute;
+
+    top: 18px;
+    bottom: 18px;
+    left: 18px;
+    right: 18px;
+
+    border: 3px double #d4af37;
+
+    border-radius: 4px 14px 14px 4px;
+
+    box-shadow:
+        0 0 5px rgba(212, 175, 55, 0.4),
+        inset 0 0 5px rgba(212, 175, 55, 0.2);
+
+    pointer-events: none;
+}
+
+/* ==========================================
+   CONTENIDO DE LA PORTADA
+========================================== */
+
+.contenido-portada {
+    position: relative;
+
+    width: 100%;
+    height: 100%;
+
+    padding: 26px 25px;
+
+    display: flex;
+    flex-direction: column;
+
+    justify-content: space-evenly;
+    align-items: center;
+
+    gap: 8px;
+
+    text-align: center;
+
+    z-index: 2;
+}
+
+/* ==========================================
+   TÍTULO
+========================================== */
+
+.contenido-portada h1 {
+    width: 100%;
+    max-width: 260px;
+
+    font-size: 25px;
+    line-height: 1.3;
+
+    color: #e8c878;
+
+    font-weight: bold;
+    letter-spacing: 0.5px;
+
+    text-align: center;
+
+    text-shadow:
+        1px 1px 0 #3b2415,
+        2px 2px 2px rgba(0, 0, 0, 0.6),
+        0 0 8px rgba(212, 175, 55, 0.25);
+}
+
+/* ==========================================
+   LAZO CON INICIALES A y I
+========================================== */
+
+.lazo {
+    position: relative;
+
+    width: 65px;
+    height: 30px;
+
+    flex-shrink: 0;
+}
+
+.lazo-izquierda,
+.lazo-derecha {
+    position: absolute;
+
+    width: 30px;
+    height: 23px;
+
+    top: 3px;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    background: linear-gradient(
+        135deg,
+        #f3dca3,
+        #b88b42
+    );
+
+    border: 2px solid #8b632b;
+}
+
+.lazo-izquierda {
+    left: 3px;
+
+    border-radius: 70% 20% 60% 30%;
+
+    transform: rotate(15deg);
+}
+
+.lazo-derecha {
+    right: 3px;
+
+    border-radius: 20% 70% 30% 60%;
+
+    transform: rotate(-15deg);
+}
+
+.nudo {
+    position: absolute;
+
+    width: 15px;
+    height: 17px;
+
+    left: 25px;
+    top: 7px;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    background: #e8c878;
+
+    border: 2px solid #8b632b;
+    border-radius: 50%;
+
+    z-index: 2;
+}
+
+/* Letras */
+
+.lazo-izquierda::after,
+.lazo-derecha::after,
+.nudo::after {
+    font-family: Georgia, serif;
+    font-weight: bold;
+
+    color: #69401f;
+}
+
+.lazo-izquierda::after {
+    content: "A";
+    font-size: 15px;
+
+    transform: rotate(-15deg);
+}
+
+.lazo-derecha::after {
+    content: "I";
+    font-size: 15px;
+
+    transform: rotate(15deg);
+}
+
+.nudo::after {
+    content: "y";
+    font-size: 12px;
+}
+
+/* ==========================================
+   ADORNOS DORADOS
+========================================== */
+
+.adorno-dorado {
+    display: flex;
+    justify-content: center;
+
+    gap: 12px;
+
+    color: #e8c878;
+    font-size: 16px;
+}
+
+.adorno-inferior {
+    color: #e8c878;
+
+    font-size: 24px;
+    line-height: 1;
+}
+
+/* ==========================================
+   ESQUINAS DORADAS
+========================================== */
+
+.esquina {
+    position: absolute;
+
+    width: 26px;
+    height: 26px;
+
+    border-color: #e8c878;
+    border-style: solid;
+
+    z-index: 3;
+}
+
+.arriba-izquierda {
+    top: 27px;
+    left: 27px;
+
+    border-width: 2px 0 0 2px;
+}
+
+.arriba-derecha {
+    top: 27px;
+    right: 27px;
+
+    border-width: 2px 2px 0 0;
+}
+
+.abajo-izquierda {
+    bottom: 27px;
+    left: 27px;
+
+    border-width: 0 0 2px 2px;
+}
+
+.abajo-derecha {
+    bottom: 27px;
+    right: 27px;
+
+    border-width: 0 2px 2px 0;
+}
+
+/* ==========================================
+   ESCENA DE OSITOS
+========================================== */
+
+.escena-ositos {
+    width: 260px;
+    max-width: 100%;
+
+    height: 155px;
+
+    position: relative;
+    flex-shrink: 0;
+}
+
+/* ==========================================
+   OSITOS
+========================================== */
+
+.osito {
+    position: absolute;
+
+    width: 100px;
+    height: 125px;
+
+    --pelaje: #c78748;
+    --pelaje-oscuro: #9e592c;
+    --pelaje-claro: #eab475;
+
+    filter: drop-shadow(
+        2px 5px 4px rgba(0, 0, 0, 0.25)
+    );
+}
+
+/* Osito miel */
+
+.osito-miel {
+    left: 34px;
+    bottom: 3px;
+
+    transform: rotate(-7deg);
+}
+
+/* Osito crema */
+
+.osito-crema {
+    right: 34px;
+    bottom: 3px;
+
+    --pelaje: #eed2a3;
+    --pelaje-oscuro: #c59b69;
+    --pelaje-claro: #fff0ce;
+
+    transform: rotate(7deg);
+}
+
+/* ==========================================
+   CUERPO
+========================================== */
+
+.cuerpo {
+    position: absolute;
+
+    width: 75px;
+    height: 80px;
+
+    left: 12px;
+    bottom: 8px;
+
+    background: radial-gradient(
+        circle at 35% 25%,
+        var(--pelaje-claro),
+        var(--pelaje) 60%,
+        var(--pelaje-oscuro)
+    );
+
+    border-radius: 48% 48% 42% 42%;
+
+    z-index: 1;
+}
+
+.barriguita {
+    position: absolute;
+
+    width: 48px;
+    height: 55px;
+
+    left: 13px;
+    top: 13px;
+
+    background: #f8dfb4;
+
+    border-radius: 50%;
+}
+
+/* ==========================================
+   OREJAS
+========================================== */
+
+.oreja {
+    position: absolute;
+
+    width: 30px;
+    height: 32px;
+
+    top: 0;
+
+    background: var(--pelaje);
+
+    border: 3px solid var(--pelaje-oscuro);
+    border-radius: 50%;
+
+    z-index: 1;
+}
+
+.oreja::after {
+    content: "";
+
+    position: absolute;
+
+    width: 16px;
+    height: 18px;
+
+    top: 5px;
+    left: 4px;
+
+    background: #dca2a0;
+    border-radius: 50%;
+}
+
+.oreja-izquierda {
+    left: 10px;
+}
+
+.oreja-derecha {
+    right: 10px;
+}
+
+/* ==========================================
+   CABEZA
+========================================== */
+
+.cabeza {
+    position: absolute;
+
+    width: 82px;
+    height: 75px;
+
+    top: 13px;
+    left: 9px;
+
+    background: radial-gradient(
+        circle at 35% 25%,
+        var(--pelaje-claro),
+        var(--pelaje) 65%,
+        var(--pelaje-oscuro)
+    );
+
+    border-radius: 48% 48% 45% 45%;
+
+    z-index: 5;
+}
+
+/* ==========================================
+   OJOS
+========================================== */
+
+.ojo {
+    position: absolute;
+
+    width: 7px;
+    height: 9px;
+
+    background: #302019;
+
+    border-radius: 50%;
+
+    top: 30px;
+}
+
+.ojo-izquierdo {
+    left: 24px;
+}
+
+.ojo-derecho {
+    right: 24px;
+}
+
+/* ==========================================
+   MEJILLAS
+========================================== */
+
+.mejilla {
+    position: absolute;
+
+    width: 15px;
+    height: 10px;
+
+    background: rgba(226, 120, 120, 0.45);
+
+    border-radius: 50%;
+
+    top: 43px;
+}
+
+.mejilla-izquierda {
+    left: 10px;
+}
+
+.mejilla-derecha {
+    right: 10px;
+}
+
+/* ==========================================
+   HOCICO
+========================================== */
+
+.hocico {
+    position: absolute;
+
+    width: 33px;
+    height: 26px;
+
+    background: #f8dfb8;
+
+    border-radius: 50%;
+
+    left: 24px;
+    bottom: 8px;
+}
+
+.nariz {
+    position: absolute;
+
+    width: 11px;
+    height: 8px;
+
+    background: #56372d;
+
+    border-radius: 50% 50% 65% 65%;
+
+    top: 5px;
+    left: 11px;
+}
+
+.sonrisa {
+    position: absolute;
+
+    width: 14px;
+    height: 8px;
+
+    border-bottom: 2px solid #56372d;
+    border-radius: 50%;
+
+    left: 9px;
+    bottom: 5px;
+}
+
+/* ==========================================
+   BRAZOS
+========================================== */
+
+.brazo {
+    position: absolute;
+
+    width: 29px;
+    height: 54px;
+
+    background: var(--pelaje);
+    border-radius: 50%;
+
+    top: 61px;
+
+    z-index: 2;
+}
+
+.brazo-izquierdo {
+    left: 2px;
+    transform: rotate(30deg);
+}
+
+.brazo-derecho {
+    right: 2px;
+    transform: rotate(-30deg);
+}
+
+/* ==========================================
+   PIERNAS
+========================================== */
+
+.pierna {
+    position: absolute;
+
+    width: 36px;
+    height: 34px;
+
+    background: var(--pelaje);
+
+    border-radius: 50%;
+
+    bottom: 0;
+
+    z-index: 4;
+}
+
+.pierna::after {
+    content: "";
+
+    position: absolute;
+
+    width: 23px;
+    height: 22px;
+
+    background: #f6d4a7;
+
+    border-radius: 50%;
+
+    left: 6px;
+    top: 6px;
+}
+
+.pierna-izquierda {
+    left: 7px;
+}
+
+.pierna-derecha {
+    right: 7px;
+}
+
+/* ==========================================
+   ESTRELLAS
+========================================== */
+
+.estrella {
+    position: absolute;
+
+    color: #f5d788;
+
+    font-size: 20px;
+
+    animation: brillar 3s ease-in-out infinite;
+}
+
+.estrella-1 {
+    top: 15px;
+    left: 10px;
+}
+
+.estrella-2 {
+    top: 0;
+    right: 40px;
+
+    animation-delay: 1s;
+}
+
+.estrella-3 {
+    bottom: 20px;
+    right: 5px;
+
+    animation-delay: 2s;
+}
+
+@keyframes brillar {
+    0%, 100% {
+        opacity: 0.5;
+        transform: scale(0.8);
+    }
+
+    50% {
+        opacity: 1;
+        transform: scale(1.2);
+    }
+}
+
+/* ==========================================
+   FLORES
+========================================== */
+
+.flor {
+    position: absolute;
+
+    width: 28px;
+    height: 28px;
+
+    background:
+        radial-gradient(circle at 50% 20%, #f5dbaa 0 5px, transparent 6px),
+        radial-gradient(circle at 80% 50%, #f5dbaa 0 5px, transparent 6px),
+        radial-gradient(circle at 50% 80%, #f5dbaa 0 5px, transparent 6px),
+        radial-gradient(circle at 20% 50%, #f5dbaa 0 5px, transparent 6px),
+        radial-gradient(circle at center, #d4af37 0 5px, transparent 6px);
+}
+
+.flor-izquierda {
+    left: 5px;
+    bottom: 0;
+}
+
+.flor-derecha {
+    right: 5px;
+    bottom: 0;
+}
+
+/* ==========================================
+   FRASE DE LA PORTADA
+========================================== */
+
+.contenido-portada .frase {
+    width: 100%;
+    max-width: 230px;
+
+    font-size: 13px;
+    line-height: 1.5;
+
+    color: #f3dca3;
+
+    font-style: italic;
+    text-align: center;
+}
+
+/* ==========================================
+   INTERIOR DE LA CUBIERTA IZQUIERDA
+========================================== */
+
+.interior-portada {
+    transform: rotateY(180deg);
+
+    background: linear-gradient(
+        135deg,
+        #f4e7cb,
+        #e8d2a8,
+        #d8bc8c
+    );
+
+    border: 5px solid #8b5a35;
+
+    border-radius: 20px 8px 8px 20px;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    box-shadow:
+        inset -10px 0 18px rgba(90, 60, 30, 0.15);
+}
+
+.marco-interior {
+    width: 85%;
+    height: 88%;
+
+    border: 2px solid #b48b48;
+    border-radius: 10px;
+
+    padding: 25px;
+
+    display: flex;
+    flex-direction: column;
+
+    justify-content: center;
+    align-items: center;
+
+    gap: 30px;
+
+    text-align: center;
+}
+
+.marco-interior h2 {
+    font-size: 27px;
+    color: #795033;
+}
+
+.marco-interior p {
+    font-size: 18px;
+    line-height: 1.6;
+
+    font-style: italic;
+
+    color: #795033;
+}
+
+.ornamento {
+    color: #b48b48;
+    font-size: 22px;
+}
+
+/* ==========================================
+   PRIMERA PÁGINA DERECHA
+========================================== */
+
+.pagina-interior {
+    position: absolute;
+
+    top: 0;
+    left: 0;
+
+    width: 100%;
+    height: 100%;
+
+    background: linear-gradient(
+        135deg,
+        #fff8e8,
+        #f2e2c4,
+        #e8d2a8
+    );
+
+    border: 5px solid #d6bd91;
+
+    border-radius: 8px 15px 15px 8px;
+
+    box-shadow:
+        inset 8px 0 15px rgba(90, 60, 30, 0.15);
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    z-index: 1;
+}
+
+/* Contenido de la página */
+
+.contenido-pagina {
+    width: 100%;
+
+    padding: 35px;
+
+    text-align: center;
+
+    color: #69452c;
+}
+
+.contenido-pagina h2 {
+    font-size: 26px;
+
+    margin-bottom: 25px;
+
+    color: #70492e;
+}
+
+.separador {
+    color: #b48b48;
+
+    font-size: 22px;
+
+    margin-bottom: 30px;
+}
+
+.contenido-pagina p {
+    font-size: 18px;
+
+    font-style: italic;
+    line-height: 1.6;
+}
+
+/* ==========================================
+   BOTÓN CERRAR LIBRO
+========================================== */
+
+#cerrarLibro {
+    margin-top: 35px;
+
+    padding: 10px 20px;
+
+    background: #795033;
+
+    color: #f8e6bd;
+
+    border: 2px solid #c9a35d;
+    border-radius: 8px;
+
+    font-family: Georgia, serif;
+    font-size: 14px;
+
+    cursor: pointer;
+
+    transition: background 0.3s ease;
+}
+
+#cerrarLibro:hover {
+    background: #56351f;
+}
+
+/* ==========================================
+   ACCESIBILIDAD
+========================================== */
+
+#portadaLibro:focus-visible,
+#cerrarLibro:focus-visible {
+    outline: 3px solid #e8c878;
+    outline-offset: 4px;
+}
+
+/* ==========================================
+   PANTALLAS PEQUEÑAS
+========================================== */
+
+@media (max-width: 760px) {
+
+    .contenedor {
+        overflow: auto;
+        justify-content: safe center;
+    }
+
+    .libro {
+        width: 300px;
+        height: 420px;
+    }
+
+    .contenido-portada {
+        padding: 22px;
+        gap: 6px;
+    }
+
+    .contenido-portada h1 {
+        font-size: 21px;
+        max-width: 220px;
+    }
+
+    .escena-ositos {
+        height: 135px;
+        transform: scale(0.85);
+    }
+
+    .contenido-portada .frase {
+        font-size: 12px;
+        max-width: 210px;
+    }
+
+    .adorno-inferior {
+        font-size: 20px;
+    }
+
+    .contenido-pagina,
+    .marco-interior {
+        padding: 20px;
+    }
+
+    .contenido-pagina h2,
+    .marco-interior h2 {
+        font-size: 22px;
+    }
+
+    .libro.abierto {
+        transform: translateX(50%) scale(0.9);
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+
+    .estrella {
+        animation: none;
+    }
+
+    .libro,
+    .cubierta {
+        transition: none;
+    }
+}
+/* ==========================================
+   NAVEGACIÓN DEL LIBRO
+========================================== */
+
+.contenido-pagina {
+    max-height: 100%;
+    overflow-y: auto;
+}
+
+#textoPagina {
+    white-space: pre-line;
+    overflow-wrap: break-word;
+}
+
+.numero-pagina {
+    margin-top: 18px;
+
+    font-size: 13px;
+    color: #9b7850;
+}
+
+.controles-paginas {
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+
+    margin-top: 20px;
+}
+
+.controles-paginas button {
+    padding: 9px 12px;
+
+    background: #795033;
+
+    color: #f8e6bd;
+
+    border: 2px solid #c9a35d;
+    border-radius: 8px;
+
+    font-family: Georgia, serif;
+    font-size: 12px;
+
+    cursor: pointer;
+}
+
+.controles-paginas button:hover:not(:disabled) {
+    background: #56351f;
+}
+
+.controles-paginas button:disabled {
+    opacity: 0.4;
+    cursor: not-allowed;
+}
+
+#cerrarLibro {
+    margin-top: 15px;
+}
+/* ==========================================
+   CONTENEDOR EXTERIOR DEL LIBRO
+========================================== */
+
+.area-libro {
+    width: 350px;
+    height: 480px;
+
+    position: relative;
+
+    flex-shrink: 0;
+}
+
+/* Mantener el libro en su posición original */
+
+.area-libro .libro {
+    position: relative;
+
+    width: 350px;
+    height: 480px;
+}
+
+/* ==========================================
+   BOTONES FUERA DEL LIBRO
+========================================== */
+
+.controles-exteriores {
+    position: absolute;
+
+    top: calc(100% + 35px);
+    left: 50%;
+
+    transform: translateX(-50%);
+
+    width: 700px;
+    max-width: calc(100vw - 20px);
+
+    display: flex;
+
+    justify-content: center;
+    align-items: center;
+
+    gap: 15px;
+
+    flex-wrap: wrap;
+
+    z-index: 30;
+}
+
+/* Ocultar botones cuando el libro está cerrado */
+
+.controles-exteriores[hidden] {
+    display: none;
+}
+
+/* Diseño de botones */
+
+.controles-exteriores button {
+    padding: 12px 20px;
+
+    background: #795033;
+
+    color: #f8e6bd;
+
+    border: 2px solid #c9a35d;
+
+    border-radius: 8px;
+
+    font-family: Georgia, serif;
+    font-size: 14px;
+
+    cursor: pointer;
+
+    transition: background 0.3s ease;
+}
+
+/* Efecto al pasar el cursor */
+
+.controles-exteriores button:hover:not(:disabled) {
+    background: #56351f;
+}
+
+/* Botones desactivados */
+
+.controles-exteriores button:disabled {
+    opacity: 0.4;
+    cursor: not-allowed;
+}
+
+/* ==========================================
+   TEXTO DE AMBAS PÁGINAS
+========================================== */
+
+#textoIzquierda,
+#textoDerecha {
+    white-space: pre-line;
+    overflow-wrap: break-word;
+}
+
+.numero-pagina {
+    margin-top: 18px;
+
+    font-size: 13px;
+    color: #9b7850;
+}
+
+/* Evitar que los textos largos se salgan */
+
+.marco-interior,
+.contenido-pagina {
+    max-height: 100%;
+    overflow-y: auto;
+}
+
+/* ==========================================
+   PANTALLAS PEQUEÑAS
+========================================== */
+
+@media (max-width: 760px) {
+
+    .area-libro,
+    .area-libro .libro {
+        width: 300px;
+        height: 420px;
+    }
+
+    .controles-exteriores {
+        gap: 8px;
+    }
+
+    .controles-exteriores button {
+        padding: 9px 12px;
+        font-size: 12px;
+    }
+}
+/* ==========================================
+   ANIMACIÓN PARA PASAR LAS HOJAS
+========================================== */
+
+/* Hoja que girará */
+
+.hoja-giratoria {
+    position: absolute;
+
+    top: 0;
+    left: 0;
+
+    width: 100%;
+    height: 100%;
+
+    transform-origin: left center;
+    transform-style: preserve-3d;
+
+    transform: rotateY(0deg);
+
+    z-index: 30;
+
+    pointer-events: none;
+}
+
+/* Ocultar cuando no esté en uso */
+
+.hoja-giratoria[hidden] {
+    display: none;
+}
+
+/* ==========================================
+   DOS CARAS DE LA HOJA
+========================================== */
+
+.cara-hoja {
+    position: absolute;
+
+    top: 0;
+    left: 0;
+
+    width: 100%;
+    height: 100%;
+
+    backface-visibility: hidden;
+    -webkit-backface-visibility: hidden;
+
+    overflow: hidden;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+/* ==========================================
+   CARA FRONTAL
+========================================== */
+
+.frente-hoja {
+    background: linear-gradient(
+        135deg,
+        #fff8e8,
+        #f2e2c4,
+        #e8d2a8
+    );
+
+    border: 5px solid #d6bd91;
+
+    border-radius: 8px 15px 15px 8px;
+
+    box-shadow:
+        inset 8px 0 15px rgba(90, 60, 30, 0.15);
+}
+
+/* ==========================================
+   CARA POSTERIOR
+========================================== */
+
+.reverso-hoja {
+    transform: rotateY(180deg);
+
+    background: linear-gradient(
+        135deg,
+        #f4e7cb,
+        #e8d2a8,
+        #d8bc8c
+    );
+
+    border: 5px solid #d6bd91;
+
+    border-radius: 15px 8px 8px 15px;
+
+    box-shadow:
+        inset -8px 0 15px rgba(90, 60, 30, 0.15);
+}
+
+/* ==========================================
+   CONTENIDO DE LAS HOJAS
+========================================== */
+
+.contenido-hoja {
+    width: 85%;
+    max-height: 88%;
+
+    padding: 22px;
+
+    border: 2px solid #b48b48;
+    border-radius: 10px;
+
+    display: flex;
+    flex-direction: column;
+
+    justify-content: center;
+    align-items: center;
+
+    gap: 18px;
+
+    text-align: center;
+
+    overflow-y: auto;
+}
+
+/* Títulos */
+
+.contenido-hoja h2 {
+    font-family: Georgia, serif;
+
+    font-size: 25px;
+    line-height: 1.3;
+
+    color: #795033;
+
+    overflow-wrap: break-word;
+}
+
+/* Textos */
+
+.contenido-hoja p {
+    font-family: Georgia, serif;
+
+    font-size: 17px;
+    line-height: 1.7;
+
+    color: #795033;
+
+    font-style: italic;
+
+    white-space: pre-line;
+    overflow-wrap: break-word;
+}
+
+/* ==========================================
+   AJUSTES PARA PANTALLAS PEQUEÑAS
+========================================== */
+
+@media (max-width: 760px) {
+
+    .contenido-hoja {
+        padding: 15px;
+        gap: 12px;
+    }
+
+    .contenido-hoja h2 {
+        font-size: 21px;
+    }
+
+    .contenido-hoja p {
+        font-size: 14px;
+    }
+}
+/* ==========================================
+   CORRECCIÓN DEL PASO DE HOJAS
+========================================== */
+
+/* La hoja conserva su tamaño original */
+
+.hoja-giratoria {
+    position: absolute;
+
+    top: 0;
+    left: 0;
+
+    width: 100%;
+    height: 100%;
+
+    transform-origin: left center;
+    transform-style: preserve-3d;
+
+    z-index: 30;
+
+    pointer-events: none;
+}
+
+/* Respetar el estado oculto */
+
+.hoja-giratoria[hidden] {
+    display: none;
+}
+
+/* Caras de la hoja */
+
+.frente-hoja,
+.reverso-hoja {
+    width: 100%;
+    height: 100%;
+
+    backface-visibility: hidden;
+    -webkit-backface-visibility: hidden;
+}
+
+/* Contenido del papel */
+
+.contenido-hoja {
+    width: 85%;
+    max-height: 88%;
+
+    overflow-y: auto;
+    overflow-x: hidden;
+
+    scrollbar-width: none;
+
+    padding: 18px;
+
+    box-sizing: border-box;
+}
+
+/* Ocultar barra de desplazamiento en Chrome */
+
+.contenido-hoja::-webkit-scrollbar {
+    display: none;
+}
+
+/* Mantener títulos dentro de la hoja */
+
+.contenido-hoja h2 {
+    max-width: 100%;
+
+    font-size: 25px;
+    line-height: 1.3;
+
+    overflow-wrap: break-word;
+}
+
+/* Ajustar párrafos */
+
+.contenido-hoja p {
+    max-width: 100%;
+
+    font-size: 16px;
+    line-height: 1.6;
+
+    white-space: pre-line;
+    overflow-wrap: break-word;
+}
+/* ==========================================
+   CORRECCIÓN DEL PASO DE HOJAS
+========================================== */
+
+/* La hoja conserva su tamaño original */
+
+.hoja-giratoria {
+    position: absolute;
+
+    top: 0;
+    left: 50%;
+
+    width: 100%;
+    height: 100%;
+
+    transform-origin: left center;
+    transform-style: preserve-3d;
+
+    z-index: 30;
+
+    pointer-events: none;
+}
+
+/* Respetar el estado oculto */
+
+.hoja-giratoria[hidden] {
+    display: none;
+}
+
+/* Caras de la hoja */
+
+.frente-hoja,
+.reverso-hoja {
+    width: 100%;
+    height: 100%;
+
+    backface-visibility: hidden;
+    -webkit-backface-visibility: hidden;
+}
+
+/* Contenido del papel */
+
+.contenido-hoja {
+    width: 85%;
+    max-height: 88%;
+
+    overflow-y: auto;
+    overflow-x: hidden;
+
+    scrollbar-width: none;
+
+    padding: 18px;
+
+    box-sizing: border-box;
+}
+
+/* Ocultar barra de desplazamiento en Chrome */
+
+.contenido-hoja::-webkit-scrollbar {
+    display: none;
+}
+
+/* Mantener títulos dentro de la hoja */
+
+.contenido-hoja h2 {
+    max-width: 100%;
+
+    font-size: 25px;
+    line-height: 1.3;
+
+    overflow-wrap: break-word;
+}
+
+/* Ajustar párrafos */
+
+.contenido-hoja p {
+    max-width: 100%;
+
+    font-size: 16px;
+    line-height: 1.6;
+
+    white-space: pre-line;
+    overflow-wrap: break-word;
+}
+/* ==========================================
+   MARCO DORADO DE LA PÁGINA DERECHA
+========================================== */
+
+.pagina-interior::after {
+    content: "";
+
+    position: absolute;
+
+    top: 30px;
+    bottom: 30px;
+    left: 30px;
+    right: 30px;
+
+    border: 2px solid #b48b48;
+    border-radius: 10px;
+
+    pointer-events: none;
+}
+
+/* Mantener el contenido dentro del marco */
+
+.contenido-pagina {
+    position: relative;
+
+    width: 85%;
+    max-height: 85%;
+
+    padding: 20px;
+
+    z-index: 2;
+
+    overflow-y: auto;
+}
+/* ==========================================
+   OCULTAR SCROLL DE LAS PÁGINAS
+========================================== */
+
+/* Páginas izquierda y derecha */
+
+.marco-interior,
+.contenido-pagina,
+.contenido-hoja {
+
+    overflow-y: auto;
+    overflow-x: hidden;
+
+    /* Ocultar barra de desplazamiento */
+    scrollbar-width: none;
+
+    /* Compatibilidad con navegadores antiguos */
+    -ms-overflow-style: none;
+}
+
+/* Ocultar barra visual en Chrome, Edge y Safari */
+
+.marco-interior::-webkit-scrollbar,
+.contenido-pagina::-webkit-scrollbar,
+.contenido-hoja::-webkit-scrollbar {
+
+    display: none;
+}
+/* ==========================================
+   MARCOS UNIFORMES PARA TODAS LAS HOJAS
+========================================== */
+
+/* Todas las páginas tendrán la misma referencia */
+
+.pagina-interior,
+.interior-portada,
+.cara-hoja {
+    box-sizing: border-box;
+}
+
+/* ==========================================
+   MARCO DE LA PÁGINA DERECHA
+========================================== */
+
+.pagina-interior::after {
+    content: "";
+
+    position: absolute;
+
+    top: 30px;
+    right: 30px;
+    bottom: 30px;
+    left: 30px;
+
+    border: 2px solid #b48b48;
+    border-radius: 10px;
+
+    pointer-events: none;
+}
+
+/* ==========================================
+   MARCO DE LA PÁGINA IZQUIERDA
+========================================== */
+
+.marco-interior {
+    width: calc(100% - 60px);
+    height: calc(100% - 60px);
+
+    max-height: none;
+
+    margin: 0;
+
+    border: 2px solid #b48b48;
+    border-radius: 10px;
+
+    box-sizing: border-box;
+}
+
+/* ==========================================
+   MARCOS DE LAS HOJAS GIRATORIAS
+========================================== */
+
+.cara-hoja::after {
+    content: "";
+
+    position: absolute;
+
+    top: 30px;
+    right: 30px;
+    bottom: 30px;
+    left: 30px;
+
+    border: 2px solid #b48b48;
+    border-radius: 10px;
+
+    pointer-events: none;
+}
+
+/* ==========================================
+   CONTENIDO DE LA HOJA GIRATORIA
+========================================== */
+
+.contenido-hoja {
+    position: relative;
+
+    width: calc(100% - 60px);
+    height: calc(100% - 60px);
+
+    max-height: none;
+
+    padding: 22px;
+
+    display: flex;
+    flex-direction: column;
+
+    justify-content: center;
+    align-items: center;
+
+    gap: 18px;
+
+    box-sizing: border-box;
+
+    border: none;
+}
