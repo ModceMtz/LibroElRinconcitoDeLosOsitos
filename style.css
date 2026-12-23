@@ -1744,74 +1744,184 @@ body {
     border: none;
 }
 /* ==========================================
-   AJUSTE DEL LIBRO PARA TELÉFONOS
+   LIBRO EN TELÉFONOS
 ========================================== */
+
+#visorMovil {
+    display: none;
+}
+
+#visorMovil[hidden] {
+    display: none !important;
+}
 
 @media (max-width: 600px) {
 
-    /* Centrar el contenido */
+    body {
+        overflow-x: hidden;
+    }
 
-    .contenedor {
+    /* Ocultar el libro de dos páginas
+       únicamente cuando esté abierto */
+
+    .libro.abierto {
+        visibility: hidden;
+    }
+
+    /* Visor de una página */
+
+    #visorMovil:not([hidden]) {
+        display: block;
+
+        width: min(92vw, 420px);
+        height: min(72vh, 580px);
+
+        margin: 20px auto;
+
+        position: relative;
+
+        perspective: 1200px;
+    }
+
+    /* Fondo de la página */
+
+    .pagina-movil {
         width: 100%;
-        max-width: 100%;
+        height: 100%;
+
+        position: absolute;
+        inset: 0;
+
+        box-sizing: border-box;
+
+        background: linear-gradient(
+            145deg,
+            #f8edd4,
+            #e5cba0
+        );
+
+        border: 5px solid #d7bb8b;
+        border-radius: 14px;
+
+        box-shadow:
+            8px 10px 0 #50301e,
+            10px 15px 25px rgba(0,0,0,0.2);
+
+        padding: 30px;
 
         display: flex;
         flex-direction: column;
+
         align-items: center;
+        justify-content: center;
+
+        color: #754a31;
+
+        text-align: center;
+        font-family: Georgia, serif;
     }
 
-    /* Mantener las proporciones del libro */
+    /* Marco dorado */
 
-    .area-libro {
-        width: 700px;
-        height: 480px;
+    .pagina-movil::after {
+        content: "";
 
-        margin-left: auto;
-        margin-right: auto;
+        position: absolute;
 
-        zoom: 0.55;
+        inset: 22px;
+
+        border: 2px solid #b48b48;
+        border-radius: 10px;
+
+        pointer-events: none;
     }
 
-    /* Recuperar el tamaño original
-       de las hojas antes de reducirlas */
+    /* Contenido */
 
-    .libro {
-        width: 350px;
-        height: 480px;
+    .pagina-movil-contenido {
+        position: relative;
+        z-index: 2;
+
+        width: 100%;
+        max-height: 100%;
+
+        overflow-y: auto;
+        overflow-x: hidden;
+
+        scrollbar-width: none;
+
+        padding: 12px;
+        box-sizing: border-box;
     }
 
-    /* Mantener los botones debajo */
+    .pagina-movil-contenido::-webkit-scrollbar {
+        display: none;
+    }
+
+    .pagina-movil h2 {
+        font-size: clamp(20px, 6vw, 29px);
+        line-height: 1.25;
+
+        margin-bottom: 25px;
+
+        overflow-wrap: break-word;
+    }
+
+    .pagina-movil p {
+        font-size: clamp(16px, 4.5vw, 20px);
+        line-height: 1.65;
+
+        white-space: pre-line;
+        overflow-wrap: break-word;
+    }
+
+    .numero-movil {
+        margin-top: 25px;
+        font-size: 14px;
+    }
+
+    /* Hoja que gira */
+
+    .hoja-movil-giratoria {
+        position: absolute;
+        inset: 0;
+
+        transform-style: preserve-3d;
+
+        z-index: 10;
+
+        pointer-events: none;
+    }
+
+    .cara-movil {
+        position: absolute;
+        inset: 0;
+
+        backface-visibility: hidden;
+        -webkit-backface-visibility: hidden;
+    }
+
+    .cara-movil.reverso {
+        transform: rotateY(180deg);
+    }
+
+    /* Botones */
 
     .controles-exteriores {
-        display: flex;
+        width: 100%;
+        max-width: 440px;
 
+        margin: 25px auto;
+
+        display: flex;
         justify-content: center;
         flex-wrap: wrap;
 
-        gap: 10px;
-
-        max-width: 100%;
-
-        margin-top: 25px;
+        gap: 8px;
     }
 
     .controles-exteriores button {
         font-size: 13px;
         padding: 10px 12px;
-    }
-}
-
-/* Teléfonos más estrechos */
-
-@media (max-width: 400px) {
-
-    .area-libro {
-        zoom: 0.44;
-    }
-
-}
-@media (max-width: 600px) {
-    body {
-        background: red !important;
     }
 }
