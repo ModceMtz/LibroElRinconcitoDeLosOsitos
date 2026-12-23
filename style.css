@@ -1743,3 +1743,70 @@ body {
 
     border: none;
 }
+/* ==========================================
+   AJUSTE DEL LIBRO PARA TELÉFONOS
+========================================== */
+
+@media (max-width: 600px) {
+
+    /* Centrar el contenido */
+
+    .contenedor {
+        width: 100%;
+        max-width: 100%;
+
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+    }
+
+    /* Mantener las proporciones del libro */
+
+    .area-libro {
+        width: 700px;
+        height: 480px;
+
+        margin-left: auto;
+        margin-right: auto;
+
+        zoom: 0.55;
+    }
+
+    /* Recuperar el tamaño original
+       de las hojas antes de reducirlas */
+
+    .libro {
+        width: 350px;
+        height: 480px;
+    }
+
+    /* Mantener los botones debajo */
+
+    .controles-exteriores {
+        display: flex;
+
+        justify-content: center;
+        flex-wrap: wrap;
+
+        gap: 10px;
+
+        max-width: 100%;
+
+        margin-top: 25px;
+    }
+
+    .controles-exteriores button {
+        font-size: 13px;
+        padding: 10px 12px;
+    }
+}
+
+/* Teléfonos más estrechos */
+
+@media (max-width: 400px) {
+
+    .area-libro {
+        zoom: 0.44;
+    }
+
+}
