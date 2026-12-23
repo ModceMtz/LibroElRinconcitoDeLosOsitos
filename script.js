@@ -422,3 +422,300 @@ window.actualizarPaginasLibro = function(nuevasPaginas) {
 
     mostrarPaginas();
 };
+/* ==========================================
+   MODO LECTURA PARA TELÉFONOS
+========================================== */
+
+const pantallaMovil = window.matchMedia(
+    "(max-width: 600px)"
+);
+
+let paginaMovilActual = 0;
+let animandoMovil = false;
+
+// Crear visor independiente
+
+const visorMovil = document.createElement("div");
+
+visorMovil.id = "visorMovil";
+visorMovil.hidden = true;
+
+visorMovil.innerHTML = `
+    <div class="pagina-movil" id="paginaMovil">
+        <div class="pagina-movil-contenido">
+            <h2 id="tituloMovil"></h2>
+            <p>✦ ❦ ✦</p>
+            <p id="textoMovil"></p>
+            <div class="numero-movil" id="numeroMovil"></div>
+        </div>
+    </div>
+`;
+
+// Colocar el visor antes de los controles
+
+if (controlesLibro && controlesLibro.parentNode) {
+    controlesLibro.parentNode.insertBefore(
+        visorMovil,
+        controlesLibro
+    );
+}
+
+const paginaMovil = document.getElementById("paginaMovil");
+
+// Crear el contenido de una página
+
+function contenidoPaginaMovil(indice) {
+
+    const pagina = paginas[indice];
+
+    const contenedor = document.createElement("div");
+    contenedor.className = "pagina-movil-contenido";
+
+    const titulo = document.createElement("h2");
+    titulo.textContent = pagina?.titulo || "";
+
+    const adorno = document.createElement("p");
+    adorno.textContent = "✦ ❦ ✦";
+
+    const texto = document.createElement("p");
+    texto.textContent = pagina?.texto || "";
+
+    const numero = document.createElement("div");
+    numero.className = "numero-movil";
+    numero.textContent = `Página ${indice}`;
+
+    contenedor.append(
+        titulo,
+        adorno,
+        texto,
+        numero
+    );
+
+    return contenedor;
+}
+
+// Mostrar página individual
+
+function mostrarPaginaMovil() {
+
+    paginaMovil.replaceChildren(
+        contenidoPaginaMovil(paginaMovilActual)
+    );
+
+    actualizarBotonesMoviles();
+}
+
+// Actualizar botones
+
+function actualizarBotonesMoviles() {
+
+    if (!pantallaMovil.matches) return;
+
+    anteriorPagina.disabled =
+        animandoMovil || paginaMovilActual === 0;
+
+    siguientePagina.disabled =
+        animandoMovil ||
+        paginaMovilActual >= paginas.length - 1;
+}
+
+// Pasar una sola página
+
+async function cambiarPaginaMovil(direccion) {
+
+    if (animandoMovil) return;
+
+    const siguiente = paginaMovilActual + direccion;
+
+    if (siguiente < 0 || siguiente >= paginas.length) {
+        return;
+    }
+
+    animandoMovil = true;
+    actualizarBotonesMoviles();
+
+    // Hoja temporal de dos caras
+
+    const hoja = document.createElement("div");
+    hoja.className = "hoja-movil-giratoria";
+
+    const frente = document.createElement("div");
+    frente.className = "pagina-movil cara-movil frente";
+
+    const reverso = document.createElement("div");
+    reverso.className = "pagina-movil cara-movil reverso";
+
+    frente.appendChild(
+        contenidoPaginaMovil(paginaMovilActual)
+    );
+
+    reverso.appendChild(
+        contenidoPaginaMovil(siguiente)
+    );
+
+    hoja.append(frente, reverso);
+    visorMovil.appendChild(hoja);
+
+    // La siguiente página queda debajo
+
+    paginaMovil.replaceChildren(
+        contenidoPaginaMovil(siguiente)
+    );
+
+    // Dirección del giro
+
+    hoja.style.transformOrigin =
+        direccion === 1
+            ? "left center"
+            : "right center";
+
+    const anguloFinal =
+        direccion === 1 ? -180 : 180;
+
+    const reducirMovimiento = window.matchMedia(
+        "(prefers-reduced-motion: reduce)"
+    ).matches;
+
+    try {
+
+        if (!reducirMovimiento) {
+
+            const animacion = hoja.animate(
+                [
+                    {
+                        transform: "rotateY(0deg)"
+                    },
+                    {
+                        transform: `rotateY(${anguloFinal}deg)`
+                    }
+                ],
+                {
+                    duration: 850,
+                    easing: "ease-in-out",
+                    fill: "forwards"
+                }
+            );
+
+            await animacion.finished;
+
+        }
+
+    } catch (error) {
+
+        console.error("Animación móvil:", error);
+
+    } finally {
+
+        hoja.remove();
+
+        paginaMovilActual = siguiente;
+        animandoMovil = false;
+
+        actualizarBotonesMoviles();
+
+    }
+}
+
+// Mostrar u ocultar según el estado del libro
+
+function sincronizarVisorMovil() {
+
+    const abierto = libro.classList.contains("abierto");
+
+    visorMovil.hidden = !pantallaMovil.matches || !abierto;
+
+    if (pantallaMovil.matches && abierto) {
+        mostrarPaginaMovil();
+    }
+}
+
+// Detectar apertura y cierre
+
+const observadorLibroMovil = new MutationObserver(() => {
+
+    if (libro.classList.contains("abierto")) {
+        paginaMovilActual = 0;
+    }
+
+    sincronizarVisorMovil();
+
+});
+
+observadorLibroMovil.observe(libro, {
+    attributes: true,
+    attributeFilter: ["class"]
+});
+
+// Adaptación al girar el móvil
+
+pantallaMovil.addEventListener(
+    "change",
+    sincronizarVisorMovil
+);
+
+// Interceptar navegación solo en móvil
+
+siguientePagina.addEventListener("click", function(event) {
+
+    if (!pantallaMovil.matches) return;
+
+    event.stopImmediatePropagation();
+
+    cambiarPaginaMovil(1);
+
+}, true);
+
+anteriorPagina.addEventListener("click", function(event) {
+
+    if (!pantallaMovil.matches) return;
+
+    event.stopImmediatePropagation();
+
+    cambiarPaginaMovil(-1);
+
+}, true);
+
+// Deslizar con el dedo
+
+let inicioX = 0;
+let inicioY = 0;
+
+visorMovil.addEventListener("touchstart", function(event) {
+
+    if (event.touches.length !== 1) return;
+
+    inicioX = event.touches[0].clientX;
+    inicioY = event.touches[0].clientY;
+
+}, { passive: true });
+
+visorMovil.addEventListener("touchend", function(event) {
+
+    if (!pantallaMovil.matches) return;
+    if (animandoMovil) return;
+
+    const finalX = event.changedTouches[0].clientX;
+    const finalY = event.changedTouches[0].clientY;
+
+    const diferenciaX = finalX - inicioX;
+    const diferenciaY = finalY - inicioY;
+
+    // Ignorar desplazamientos verticales
+
+    if (Math.abs(diferenciaY) > Math.abs(diferenciaX)) {
+        return;
+    }
+
+    if (diferenciaX < -55) {
+        cambiarPaginaMovil(1);
+    }
+
+    if (diferenciaX > 55) {
+        cambiarPaginaMovil(-1);
+    }
+
+}, { passive: true });
+
+// Estado inicial
+
+sincronizarVisorMovil();
