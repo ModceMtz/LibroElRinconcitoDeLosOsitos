@@ -1925,3 +1925,92 @@ body {
         padding: 10px 12px;
     }
 }
+/* ==========================================
+   CORRECCIÓN DEL VISOR MÓVIL
+========================================== */
+
+@media (max-width: 600px) {
+
+    /* Organizar el contenido verticalmente */
+
+    .contenedor {
+        width: 100%;
+        min-height: 100dvh;
+
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+
+        padding: 20px 0;
+        box-sizing: border-box;
+    }
+
+    /* Ocultar el libro original cuando se abre */
+
+    .libro.abierto {
+        visibility: hidden;
+    }
+
+    /* Posicionar la página móvil */
+
+    #visorMovil:not([hidden]) {
+        position: relative;
+
+        display: block;
+
+        width: min(88vw, 420px);
+        height: min(65dvh, 580px);
+
+        margin: 15px auto 20px;
+
+        top: auto;
+        left: auto;
+        right: auto;
+        bottom: auto;
+
+        transform: none;
+        zoom: 1;
+
+        flex-shrink: 0;
+
+        perspective: 1200px;
+    }
+
+    /* Página individual */
+
+    #visorMovil .pagina-movil {
+        position: absolute;
+
+        top: 0;
+        left: 0;
+
+        width: 100%;
+        height: 100%;
+    }
+
+    /* Mantener los controles debajo */
+
+    .controles-exteriores {
+        position: relative;
+
+        top: auto;
+        left: auto;
+        right: auto;
+        bottom: auto;
+
+        transform: none;
+
+        width: 100%;
+        max-width: 420px;
+
+        margin: 15px auto 0;
+
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: center;
+
+        gap: 10px;
+    }
+
+}

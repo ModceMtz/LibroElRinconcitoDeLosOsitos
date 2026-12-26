@@ -453,11 +453,17 @@ visorMovil.innerHTML = `
 
 // Colocar el visor antes de los controles
 
-if (controlesLibro && controlesLibro.parentNode) {
-    controlesLibro.parentNode.insertBefore(
-        visorMovil,
-        controlesLibro
+/* Colocar el visor junto al libro */
+
+const areaLibro = document.querySelector(".area-libro");
+
+if (areaLibro && areaLibro.parentNode) {
+
+    areaLibro.insertAdjacentElement(
+        "afterend",
+        visorMovil
     );
+
 }
 
 const paginaMovil = document.getElementById("paginaMovil");
@@ -622,11 +628,33 @@ function sincronizarVisorMovil() {
 
     const abierto = libro.classList.contains("abierto");
 
-    visorMovil.hidden = !pantallaMovil.matches || !abierto;
+    const modoMovil = pantallaMovil.matches;
 
-    if (pantallaMovil.matches && abierto) {
-        mostrarPaginaMovil();
+    const mostrarMovil = modoMovil && abierto;
+
+    // Mostrar la página individual
+
+    visorMovil.hidden = !mostrarMovil;
+
+    // Ocultar el espacio del libro original
+    // cuando se utiliza el visor móvil
+
+    const areaLibro = document.querySelector(".area-libro");
+
+    if (areaLibro) {
+
+        areaLibro.style.display = mostrarMovil
+            ? "none"
+            : "";
+
     }
+
+    if (mostrarMovil) {
+
+        mostrarPaginaMovil();
+
+    }
+
 }
 
 // Detectar apertura y cierre
