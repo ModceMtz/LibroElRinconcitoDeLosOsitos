@@ -643,11 +643,32 @@ function sincronizarVisorMovil() {
 
     if (areaLibro) {
 
-        areaLibro.style.display = mostrarMovil
-            ? "none"
-            : "";
+    areaLibro.style.display = mostrarMovil
+        ? "none"
+        : "";
+
+}
+
+// Mantener los controles visibles
+// mientras el libro esté abierto
+
+if (controlesLibro) {
+
+    if (mostrarMovil && areaLibro) {
+
+        // Sacar los botones del contenedor oculto
+        // y colocarlos debajo de la página móvil
+
+        visorMovil.insertAdjacentElement(
+            "afterend",
+            controlesLibro
+        );
 
     }
+
+    controlesLibro.hidden = !abierto;
+
+}
 
     if (mostrarMovil) {
 

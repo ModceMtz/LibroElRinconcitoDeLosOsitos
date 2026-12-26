@@ -2014,3 +2014,42 @@ body {
     }
 
 }
+/* ==========================================
+   BOTONES DE NAVEGACIÓN EN MÓVIL
+========================================== */
+
+@media (max-width: 600px) {
+
+    #controlesLibro:not([hidden]) {
+        display: flex !important;
+
+        justify-content: center;
+        align-items: center;
+
+        flex-wrap: wrap;
+
+        gap: 10px;
+
+        width: 95%;
+        max-width: 420px;
+
+        margin: 20px auto 0;
+
+        position: relative;
+
+        top: auto;
+        left: auto;
+        right: auto;
+        bottom: auto;
+
+        transform: none;
+
+        z-index: 50;
+    }
+
+    #controlesLibro button {
+        font-size: 14px;
+        padding: 11px 15px;
+    }
+
+}
