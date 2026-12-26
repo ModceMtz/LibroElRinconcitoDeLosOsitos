@@ -55,20 +55,92 @@ const paginas = [
     // PÁGINA 1
     {
         titulo: "El comienzo",
-        texto: `Oyeeeeeee... Jajajaja, Sabes criaturita esto en algo de lo que te prometí y no es nuestra cuevita pero si un pequeño lugar en donde podre decirte todo lo que no pude, todo lo que me hubiera gustado decirte`
+        texto: `Oyeeeeeee... Jajajaja, Sabes criaturita esto es algo de lo que te prometí y no es nuestra cuevita pero si un pequeño lugar en donde podre decirte todo lo que no pude, todo lo que me hubiera gustado decirte`
     },
 
     // PÁGINA 2
     {
-        titulo: "Sabes por que me enamore de ti?",
-        texto: "."
+        titulo: "Las ganas de tenerte cerca",
+        texto: "Con ganas de verte, con ganas de abrazarte, con ganas de mirarte a los ojos, con ganas de estar contigo."
     },
 
     // PÁGINA 3
     {
-        titulo: "Elegirte cada dia a pesar de la distancia",
-        texto: "."
-    }
+        titulo: "Mi belleza favorita",
+        texto: "Tantas cosas bonitas que hay en el mundo, pero nada se compara con esos cachetitos y tu linda sonrisa que tienes."
+    },
+    // PÁGINA 4
+    {
+        titulo: "Un amor que trasciende el tiempo",
+        texto: "No te amaré con el corazón ni con el cerebro, te amaré con el alma, porque el cerebro olvida y el corazón deja de latir, pero mi alma permanecerá para siempre, como mi amor por ti."
+    },
+    // PÁGINA 5
+    {
+        titulo: "Un puente entre tu mundo y el mío",
+        texto: "Hoy quise sentarme a escribirte con calma, como si esta carta fuera un puente entre tu mundo y el mío. No sé por dónde empezar, porque cuando alguien significa tanto, las palabras parecen quedarse pequeñas. Pero guardarme todo lo que siento sería callar una parte de mi corazón. Hay días en los que apareces en mi mente sin avisar: en medio de una canción, una conversación o incluso en el silencio. Es curioso cómo alguien puede ocupar tanto espacio en el corazón estando tan lejos. A veces imagino cómo sería si la distancia no existiera: caminar contigo sin prisa, hablar de cualquier cosa, reírnos por tonterías y compartir silencios sin sentirnos incómodos. Hay noches en las que te extraño un poco más y pienso en todas las historias que quisiera contarte y en los abrazos que todavía tenemos pendientes. Entonces recuerdo que, cuando alguien realmente importa, la distancia no borra lo que se siente; solo lo pone a prueba. Y yo quiero seguir cuidando esto que siento, sin importar cuánto tiempo pase o cuántos kilómetros nos separen. No sé qué traerá el futuro, cuándo podremos vernos ni cuándo podré mirarte a los ojos para decirte todo esto. Pero hay algo que tengo claro: siempre voy a agradecer el día en que llegaste a mi vida. Porque hay personas que llegan por casualidad, pero terminan quedándose en el corazón como si siempre hubieran pertenecido ahí. Y tú eres exactamente una de esas personas."
+    },
+    // PÁGINA 6
+    {
+        titulo: "Te elegiría una y mil veces",
+        texto: "Me enamoré de ti aun sabiendo que nuestro amor no iba a ser fácil, sabiendo la distancia que hay entre los dos y lo mucho que te extrañaría. Aun con eso lo hice y lo volvería a hacer una y otra vez si es necesario, porque mi corazón te eligió y te quiere solo a ti."
+    },
+    // PÁGINA 7
+    {
+        titulo: "Mi lugar favorito",
+        texto: "No hace falta un mapa ni promesas grandiosas, me basta tu risa rompiendo el compás, la forma en que vuelves ligeras las cosas. Eres el abrigo que esquiva el invierno, la pausa bonita después del ruido, el sí que se queda latiendo por dentro, el hogar más tibio que he conocido. Si el mundo se tuerce, si pesa el camino, tu mano me enseña cómo respirar; no sé si te busco o si ya eras destino, solo sé que contigo me quiero quedar."
+    },
+    // PÁGINA 8
+    {
+        titulo: "El destino de encontrarte",
+        texto: "La vida me llevó hasta ti. Te miro y me doy cuenta de que la vida tenía algo maravilloso reservado para mí, porque entre tantos caminos, tantas personas y tantas casualidades, tuve la fortuna de encontrarte a ti. No sabía cuándo ni cómo llegaría alguien capaz de despertar sentimientos tan profundos en mi corazón, pero hoy entiendo que nada de lo que viví fue en vano, porque cada experiencia, cada tropiezo y cada camino recorrido me fueron acercando hasta ti. Eres esa personita que la vida puso en mi destino para enseñarme que el amor más bonito no siempre se busca, a veces simplemente llega, te abraza el alma y te hace sentir que por fin estás donde siempre quisiste estar. Y si pudiera volver a empezar, elegiría cada camino nuevamente, porque todos valieron la pena si el destino era encontrarte, mirarte a los ojos y descubrir que mi lugar favorito en este mundo siempre será a tu lado. Qué hermoso regalo fue la vida al cruzarme contigo. Te elegiría una y mil veces, mi amor."
+    },
+    // PÁGINA 9
+    {
+        titulo: "El verso más hermoso de mi historia",
+        texto: "Hoy quisiera recordarte lo mucho que me gusta tu existencia, lo bonito que resulta coincidir contigo y la tranquilidad que encuentro en saber que formas parte de mis días. Si pudiera convertir mis sentimientos en flores, llenaría tu camino de ellas. Si pudiera convertir mis pensamientos en estrellas, escribiría tu nombre en todo el cielo. No sé qué nos depara el mañana, pero deseo que la vida me permita seguir descubriendo la belleza que habita en ti. Porque hay personas que llegan sin hacer ruido y terminan convirtiéndose en el verso más hermoso de nuestra historia."
+    },
+    // PÁGINA 10
+    {
+        titulo: "Un refugio para tu corazón",
+        texto: "Te digo algo... No llegué a tu vida para hacerte daño. Yo quisiera ser alguien distinto para ti: alguien con quien puedas descansar de tus tristezas. No sé cuánto tiempo nos conceda la vida, pero mientras coincidan nuestros caminos, quisiera que encuentres en mí una razón menos para tenerle miedo al mundo."
+    },
+    // PÁGINA 11
+    {
+        titulo: "Si te pasa algo, me pasa a mí",
+        texto: `C: Que
+U: Si te
+I: Pasa algo
+D: A mí
+T: Se me cae
+E: El mundo entero.`
+    },
+    // PÁGINA 12
+    {
+        titulo: "Lo que le cuento a la luna",
+        texto: "Si tú supieras que cada noche le hablo a la luna de ti, porque no tengo a quién contarle cuánto te extraño, entenderías que mi amor por ti no duerme."
+    },
+    // PÁGINA 13
+    {
+        titulo: "Siempre querré lo mejor para ti",
+        texto: "Si pudiera decirte ahorita algo sería... que todavía te amo y, aunque me duela que te vayas, deseo de corazón que te vaya bonito en la vida, que cumplas cada uno de tus sueños y que nunca te falten motivos para sonreír. Siempre voy a querer lo mejor para ti."
+    },
+    // PÁGINA 14
+    {
+        titulo: "Un secreto que quiero contarte",
+        texto: `¿Te cuento un secreto?.
+        No tienes idea de lo mucho que me alegra haberte conocido... Me gusta saber de ti, escuchar cómo estuvo tu día y encontrar cualquier excusa para seguir hablando contigo. Y aunque hay muchas cosas que todavía no hemos vivido, hay algo que tengo muy claro: quiero seguir compartiendo momentos contigo, conocerte cada día un poquito más y hacerte sentir lo especial que eres para mí.`
+    },
+    // PÁGINA 15
+    {
+        titulo: "Mi obra favorita",
+        texto: "En un mundo donde existen millones de cosas dignas de admirar, mi corazón siempre encuentra una razón para mirarte a ti, porque no importa cuántas maravillas tenga enfrente, ninguna consigue despertar en mí lo que provoca tu existencia. Y si el universo fuera un museo lleno de las obras más extraordinarias, recorrería cada rincón solamente para descubrir que mi obra favorita siempre has sido tú, porque hay bellezas que se contemplan con los ojos, pero la tuya se admira con el alma."
+    },
+    // PÁGINA 16
+    {
+        titulo: "Un abrazo hasta tus sueños",
+        texto: "Cada noche antes de irme a dormir te abrazo a la distancia y le pido a Diosito que te cuide y te proteja siempre."
+    },
+    // PÁGINA 17
 
 ];
 
@@ -364,7 +436,7 @@ portada.addEventListener("click", abrirLibro);
 
 // Abrir con teclado
 
-portada.addEventListener("keydown", function(event) {
+portada.addEventListener("keydown", function (event) {
 
     if (event.key === "Enter" || event.key === " ") {
 
@@ -395,14 +467,14 @@ mostrarPaginas();
 
 // Permitir que el editor consulte las páginas
 
-window.obtenerPaginasLibro = function() {
+window.obtenerPaginasLibro = function () {
     return paginas.map(pagina => ({ ...pagina }));
 };
 
 
 // Actualizar páginas después de cargarlas
 
-window.actualizarPaginasLibro = function(nuevasPaginas) {
+window.actualizarPaginasLibro = function (nuevasPaginas) {
 
     if (!Array.isArray(nuevasPaginas)) {
         return;
@@ -643,32 +715,32 @@ function sincronizarVisorMovil() {
 
     if (areaLibro) {
 
-    areaLibro.style.display = mostrarMovil
-        ? "none"
-        : "";
-
-}
-
-// Mantener los controles visibles
-// mientras el libro esté abierto
-
-if (controlesLibro) {
-
-    if (mostrarMovil && areaLibro) {
-
-        // Sacar los botones del contenedor oculto
-        // y colocarlos debajo de la página móvil
-
-        visorMovil.insertAdjacentElement(
-            "afterend",
-            controlesLibro
-        );
+        areaLibro.style.display = mostrarMovil
+            ? "none"
+            : "";
 
     }
 
-    controlesLibro.hidden = !abierto;
+    // Mantener los controles visibles
+    // mientras el libro esté abierto
 
-}
+    if (controlesLibro) {
+
+        if (mostrarMovil && areaLibro) {
+
+            // Sacar los botones del contenedor oculto
+            // y colocarlos debajo de la página móvil
+
+            visorMovil.insertAdjacentElement(
+                "afterend",
+                controlesLibro
+            );
+
+        }
+
+        controlesLibro.hidden = !abierto;
+
+    }
 
     if (mostrarMovil) {
 
@@ -704,7 +776,7 @@ pantallaMovil.addEventListener(
 
 // Interceptar navegación solo en móvil
 
-siguientePagina.addEventListener("click", function(event) {
+siguientePagina.addEventListener("click", function (event) {
 
     if (!pantallaMovil.matches) return;
 
@@ -714,7 +786,7 @@ siguientePagina.addEventListener("click", function(event) {
 
 }, true);
 
-anteriorPagina.addEventListener("click", function(event) {
+anteriorPagina.addEventListener("click", function (event) {
 
     if (!pantallaMovil.matches) return;
 
@@ -729,7 +801,7 @@ anteriorPagina.addEventListener("click", function(event) {
 let inicioX = 0;
 let inicioY = 0;
 
-visorMovil.addEventListener("touchstart", function(event) {
+visorMovil.addEventListener("touchstart", function (event) {
 
     if (event.touches.length !== 1) return;
 
@@ -738,7 +810,7 @@ visorMovil.addEventListener("touchstart", function(event) {
 
 }, { passive: true });
 
-visorMovil.addEventListener("touchend", function(event) {
+visorMovil.addEventListener("touchend", function (event) {
 
     if (!pantallaMovil.matches) return;
     if (animandoMovil) return;
