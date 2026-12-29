@@ -163,38 +163,47 @@ E: El mundo entero.`,
     },
     // PÁGINA 17
     {
-        titulo: "",
-        texto: ``,
+        titulo: "Gracias por coincidir",
+        texto: `Muchas gracias por compartir un pedacito de tu vida conmigo, por las pláticas nocturnas, por escucharme y por estar aquí. Gracias por cruzarte en mi camino y permitirme formar parte del tuyo.`,
         fecha: "27/11/2026"
     },
     // PÁGINA 18
     {
-        titulo: "",
-        texto: ``,
+        titulo: "No quiero a alguien, te quiero a ti",
+        texto: `No quiero un beso, quiero tus besos.
+No quiero amor, quiero tu amor.
+No quiero a alguien, te quiero a ti.`,
         fecha: "28/11/2026"
     },
     // PÁGINA 19
     {
-        titulo: "",
-        texto: ``,
+        titulo: "Un cariño que cruza distancias",
+        texto: `Aunque estés lejos, quiero que mi cariño llegue hasta ti, que la luna te cuide esta noche y que sueñes bonito. Porque, sin importar cuántos kilómetros nos separen, siempre habrá un pedacito de mí acompañándote hasta el amanecer.`,
         fecha: "29/11/2026"
     },
     // PÁGINA 20
     {
-        titulo: "",
-        texto: ``,
+        titulo: "Mi pensamiento favorito",
+        texto: `Que descanses, mi pensamiento favorito. Que la noche te abrace con la misma ternura con la que quisiera abrazarte, que la luna cuide tus sueños y las estrellas iluminen tu descanso.
+        Y si antes de dormir piensas en alguien, ojalá sea en mí, aunque sea por un instante, porque yo me iré a dormir imaginando lo bonito que será volver a encontrarte.
+Buenas noches, bonita.`,
         fecha: "30/11/2026"
     },
     // PÁGINA 21
     {
-        titulo: "",
-        texto: ``,
+        titulo: "Mi única vez",
+        texto: `Dicen que solo se ama con tanta intensidad y con toda el alma una vez en la vida. Y si eso es cierto, sé que tú eres esa vez para mí.`,
         fecha: "1/12/2026"
     },
     // PÁGINA 21
     {
-        titulo: "",
-        texto: ``,
+        titulo: "El regalo de haberte encontrado",
+        texto: `Mi princesa, hay tantas cosas bonitas que quisiera decirte que a veces no encuentro las palabras, porque sé que mereces todo lo hermoso de este mundo.
+A veces pienso en aquella vez que nos conocimos y en cómo el destino hizo que nuestros caminos se cruzaran. Llegaste inesperadamente a mi vida y la llenaste de amor, cariño y felicidad. Te convertiste en mi compañera, mi angelito de la guarda y una de las razones por las que quiero ser mejor cada día.
+Me hace inmensamente feliz despertar y saber que tengo a mi lado a la persona con la que siempre soñé. A veces basta un mensaje tuyo, unos segundos viendo tu carita o escuchando tu voz para mejorar por completo mi día. No sabes lo afortunado que me siento de tenerte en mi vida.
+Gracias por enseñarme tanto, por ayudarme a enfrentar mis problemas y por recordarme que todavía hay cosas hermosas esperándonos. Quiero cuidar este amor y corresponderte cada día, esforzándome por hacerte tan feliz como tú me haces a mí.
+Te amo más de lo que las palabras pueden explicar. Amo tu carita, tu sonrisa, tu voz y cada pequeño detalle que te hace ser tú.
+Gracias por llegar a mi vida y hacerla mucho más bonita. ¡TE AMOOOO, mi osita!`,
         fecha: "2/12/2026"
     },
     // PÁGINA 21
