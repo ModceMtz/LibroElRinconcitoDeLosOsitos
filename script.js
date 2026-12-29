@@ -208,170 +208,230 @@ Gracias por llegar a mi vida y hacerla mucho más bonita. ¡TE AMOOOO, mi osita!
     },
     // PÁGINA 21
     {
-        titulo: "",
-        texto: ``,
+        titulo: "Mi oración por ti",
+        texto: `Dios, por favor, cuídala. Es una buena mujer y estoy profundamente agradecido por haberla conocido. Guíala, bendícela y nunca la abandones.`,
         fecha: "3/12/2026"
     },
     // PÁGINA 21
     {
-        titulo: "",
-        texto: ``,
+        titulo: "Elegirte incluso cuando nadie me mira",
+        texto: `Serte fiel no es una obligación, es elegirte incluso cuando nadie me mira. Es saber que podría mirar hacia otros lados y, aun así, volver siempre a ti
+        Porque amar no es sentirse atado, sino estar tan seguro de lo que eliges que ninguna tentación vale más que cuidar el corazón de la persona que amas. Cuando amas de verdad, la lealtad no pesa: se convierte en una elección libre.`,
         fecha: "4/12/2026"
     },
     // PÁGINA 21
     {
-        titulo: "",
-        texto: ``,
+        titulo: "Lo que solo yo descubro en ti",
+        texto: `Déjame hablarte de ti, pero no de lo que cualquiera puede ver. Quiero hablarte de esos pequeños detalles que te hacen única: de tu mirada llena de historias, de tu risa que permanece en mi mente y de esa manera tan tuya de hacer que hasta los momentos más sencillos se vuelvan especiales.
+        Contigo he aprendido que el amor no está solamente en los grandes gestos, sino en las pequeñas cosas: en una mirada, una palabra, una conversación o simplemente en compartir un día cualquiera.
+Si alguien me preguntara qué significa la felicidad, no le hablaría de grandes momentos. Le diría que es tenerte frente a mí, compartir una tarde contigo y disfrutar de tu compañía, siendo simplemente tú.
+Y si pudiera construirte un mundo, sería uno donde nunca te faltaran motivos para sonreír, donde cada rincón te recordara lo maravillosa que eres. Pero entonces entiendo que no necesito imaginarlo, porque cada momento a tu lado ya hace que mi mundo sea más bonito.
+No solo te amo, también te elijo. Cada día, incluso cuando las cosas se compliquen, porque contigo entendí que el amor no es un destino al que se llega, sino un camino que quiero seguir recorriendo.
+Y si alguna vez el mundo se vuelve demasiado grande o difícil, recuerda que siempre tendrás un lugar en mi corazón donde podrás sentirte en casa.
+Tuyo, no por casualidad, sino porque contigo entendí lo bonito que es elegir a alguien`,
         fecha: "5/12/2026"
     },
     // PÁGINA 21
     {
-        titulo: "",
-        texto: ``,
+        titulo: "Siempre puedes contar conmigo",
+        texto: `Llámame, cuéntame todo, interrúmpeme y mándame todas las fotos que quieras. Dime quién nos cae mal, desahógate y comparte conmigo hasta las cosas más pequeñas.
+Abrázame, llora todo lo que necesites. Nunca me va a agobiar que sepas que estoy aquí para ti.`,
         fecha: "6/12/2026"
     },
     // PÁGINA 21
     {
-        titulo: "",
-        texto: ``,
+        titulo: "Quiero ser a quien siempre vuelvas",
+        texto: `No quiero solamente amarte, casarme contigo o besarte...
+        Quiero ser esa persona a la que tu corazón siempre quiera volver, incluso cuando sean las tres de la mañana y la vida te tenga el alma hecha un desastre.
+Quiero que seas mi hogar, así como yo quiero ser el tuyo.`,
         fecha: "7/12/2026"
     },
     // PÁGINA 21
     {
-        titulo: "",
-        texto: ``,
+        titulo: "Quiero que seas tú",
+        texto: `Quiero que seas tú, amor. Que cuando la madrugada me encuentre con el alma desordenada, sea tu nombre el que quiera pronunciar, porque incluso en mis noches más difíciles mi corazón sabe dónde quiere quedarse.
+Quiero que seas la primera persona a la que le cuente mis alegrías, mis sueños y cada pequeño logro. Y cuando la vida me pese, quiero encontrar en tus brazos ese refugio donde todo parece estar bien.
+Quiero compartir contigo mis días, mis miedos, mis locuras, mis domingos y hasta mis silencios. Quiero quererte con todo lo que soy, sin reservas y sin dejar de elegirte.
+Porque si alguna vez me preguntaran dónde quisiera estar en los momentos más felices o más difíciles de mi vida, mi respuesta sería la misma: contigo, amor. No porque no exista ningún otro lugar, sino porque ninguno se sentiría tan especial como aquel en el que estés tú.`,
         fecha: "8/12/2026"
     },
     // PÁGINA 21
     {
-        titulo: "",
-        texto: ``,
+        titulo: "Volvería a elegirte",
+        texto: `Ojalá pudieras sentir por un instante lo que siento cuando pienso en ti y entender por qué, entre tantas personas, te has convertido en mi persona favorita.
+Desde que llegaste, las cosas sencillas tienen otro significado. Cuando me sucede algo bonito, quiero contártelo; cuando veo algo hermoso, quisiera tenerte a mi lado y, cuando los días se complican, pensarte me recuerda que todavía hay motivos para sonreír.
+No te quiero porque seas perfecta, sino porque eres tú. Quiero que siempre puedas mostrarte tal como eres conmigo, sin esconder tus lágrimas ni tus preocupaciones, sabiendo que puedes encontrar en mí un lugar donde descansar el corazón.
+No te prometo una historia sin dificultades, pero sí una en la que nunca nos falten las ganas de cuidarnos, comprendernos y elegirnos.
+Quiero tiempo contigo: para conocerte más, descubrir nuevas razones para enamorarme, celebrar tus logros y construir recuerdos que algún día podamos mirar con una sonrisa.
+Agradezco profundamente haber coincidido contigo. Y si pudiera volver a vivir mi vida desde el principio, no pediría conocer a alguien mejor que tú; pediría volver a encontrarte, porque hay personas que llegan a nuestra vida y terminan convirtiéndose en una parte de nuestra felicidad que jamás quisiéramos perder.
+Y tú eres esa persona, amor mío.`,
         fecha: "9/12/2026"
     },
     // PÁGINA 21
     {
-        titulo: "",
-        texto: ``,
+        titulo: "La paz que me das",
+        texto: `Si algún día te preguntas por qué te trato tan bonito, recuerda que no todos los días se encuentra a alguien que transmite tanta paz, incluso estando lejos.`,
         fecha: "10/12/2026"
     },
     // PÁGINA 21
     {
-        titulo: "",
-        texto: ``,
+        titulo: "Un poquito más de ti",
+        texto: `Quisiera abrazarte un poquito más, besarte un poquito más, mirarte un poquito más y, sobre todo, amarte muchísimo más cada día.`,
         fecha: "11/12/2026"
     },
     // PÁGINA 21
     {
-        titulo: "",
-        texto: ``,
+        titulo: "Amar más allá de la distancia",
+        texto: `A veces quisiera tenerte aquí, abrazarte cuando extraño tu voz, mirarte a los ojos mientras te cuento cómo estuvo mi día o simplemente sentir tu mano junto a la mía.
+Aunque nos separen kilómetros, nunca han podido separar lo que siento por ti. Porque hay personas que permanecen cerca del corazón incluso cuando están lejos de los brazos, y tú eres exactamente eso para mí.
+Sé que amar a distancia no es fácil. Hay noches en las que extrañarte duele más y momentos en los que daría cualquier cosa por verte, aunque fuera unos segundos. Pero aquí sigo, eligiéndote cada día, confiando en lo que estamos construyendo y soñando con todo lo que nos espera.
+Te has convertido en mi lugar seguro, en esa persona capaz de hacerme sonreír incluso sin estar aquí. Y aunque todavía no pueda darte un beso cada noche, tienes mi lealtad, mi tiempo y todas mis ganas de seguir a tu lado.
+Sé que habrá días difíciles, pero también llegará aquel en el que ya no existan pantallas ni despedidas. Podré verte llegar, abrazarte sin prisa y quedarme contigo, como quien finalmente encuentra aquello que tanto había esperado.
+Y cuando ese momento llegue, sabremos que toda esta espera valió la pena.
+Tú eres mi casualidad favorita, mi pensamiento más bonito y la persona con la que siempre quisiera volver. Te amo hoy, mañana y a pesar de cada kilómetro que nos separa.`,
         fecha: "12/12/2026"
     },
     // PÁGINA 21
     {
-        titulo: "",
-        texto: ``,
+        titulo: "Quiero aprender a amarte bien",
+        texto: `No soy el mejor ni el más guapo, pero tengo un corazón que solo quiere amarte bien. Si alguna vez fallo, quiero aprender a hacerlo mejor y amarte como mereces. Estoy aquí para crecer contigo, no para perderte.`,
         fecha: "13/12/2026"
     },
     // PÁGINA 21
     {
-        titulo: "",
-        texto: ``,
+        titulo: "Mi confianza también es amor",
+        texto: `Soy una persona reservada, pero si algún día llego a contarte todas mis cosas personales, significa que realmente me importas, porque nunca ha sido fácil para mí abrirme y hablar de mí con los demás.`,
         fecha: "14/12/2026"
     },
     // PÁGINA 21
     {
-        titulo: "",
-        texto: ``,
+        titulo: "Quiero compartir mi vida contigo",
+        texto: `A veces imagino cómo será mi vida dentro de unos años y hay algo que deseo con todo mi corazón: que seas tú quien siga a mi lado. Quiero compartir experiencias, cumplir sueños y construir una historia de la que algún día podamos sentirnos orgullosos.
+        Quiero estar contigo en los días más bonitos, pero también cuando sientas que todo va mal. Escucharte, abrazarte cuando no encuentres palabras, celebrar tus logros y recordarte lo mucho que vales. Quiero seguir descubriéndote, incluso cuando crea que ya conozco cada detalle de ti
+        Me ilusiona pensar en todo lo que podríamos vivir: viajar, conocer lugares nuevos, tomar fotografías, compartir tardes abrazados y reírnos por cualquier tontería. Quiero que tengamos nuestras propias historias, canciones, bromas y recuerdos.
+Sé que no todo será perfecto y que habrá días difíciles, pero no espero una relación sin problemas; quiero una en la que nunca nos falten las ganas de comunicarnos, comprendernos y seguir eligiéndonos. Quiero aprender de mis errores, crecer contigo y demostrarte que mi intención es seguir haciéndote sentir amada cada día.
+No quiero vivir solamente un amor bonito contigo; quiero construir una vida a tu lado. Que algún día podamos mirar atrás, recordar cómo comenzó todo y sentirnos felices de haber seguido adelante.
+No sé qué nos espera en el futuro, pero sé lo que me gustaría encontrar: tu mano junto a la mía, tus abrazos después de un día difícil y la tranquilidad de compartir mi vida con alguien a quien amo de verdad.
+Mi mayor deseo es que seas tú, mi presente, mis planes, mis aventuras y mis años por venir. No quiero que seas solamente una bonita casualidad; quiero que seas la persona con la que pueda escribir una historia tan larga que nos falten años para contarla.`,
         fecha: "15/12/2026"
     },
     // PÁGINA 21
     {
-        titulo: "",
-        texto: ``,
+        titulo: "Siempre estaré orgulloso de ti",
+        texto: `Mientras yo exista, siempre tendrás a alguien que no te dejará sola y que estará orgulloso de ti por cada pequeño logro que consigas.`,
         fecha: "16/12/2026"
     },
     // PÁGINA 21
     {
-        titulo: "",
-        texto: ``,
+        titulo: "Todo de ti",
+        texto: `Tienes los ojitos más bonitos del mundo, unos labios que siempre voy a querer besar y un corazón que nunca voy a dejar de amar.`,
         fecha: "17/12/2026"
     },
     // PÁGINA 21
     {
-        titulo: "",
-        texto: ``,
+        titulo: "Hasta que pueda abrazarte",
+        texto: `Amar más allá de la distancia significa aprender a querer con los brazos vacíos, besar una pantalla y dormir deseando tener a esa persona a nuestro lado. Significa sonreír con una llamada que, aunque dure horas, nunca parece suficiente.
+Quisiera mirarte a los ojos y decirte cuánto te amo sin una pantalla de por medio. Abrazarte fuerte, tomar tu mano, caminar contigo y disfrutar de estar juntos sin tener que despedirnos.
+Porque extrañarte no es solamente extrañar tu presencia; es extrañar tus abrazos, tus miradas, tus ocurrencias y todos esos pequeños detalles que te hacen ser tú. Hay días en los que una llamada no alcanza y lo único que quisiera es tenerte enfrente y decirte: «Ven, quédate conmigo un ratito más».
+Sé que a veces duele, que hay momentos en los que la distancia pesa demasiado y que desearíamos que desapareciera de un momento a otro. Pero mientras llega ese día, seguiré eligiéndote, amándote y soñando con el momento en que finalmente podamos decir:
+«Por fin estás aquí... ahora sí, déjame abrazarte todo lo que te he extrañado».
+Porque esto también es amar: más allá de la distancia, del tiempo y de todo lo que hoy nos impide estar juntos.`,
         fecha: "18/12/2026"
     },
     // PÁGINA 21
     {
-        titulo: "",
-        texto: ``,
+        titulo: "Mis ojos te delatan",
+        texto: `¿Cómo no decir que me gustas, si mis ojos te miran con amor?
+        ¿Cómo no decir que me encantas, si mis labios siempre quieren pronunciar tu nombre? 
+        ¿Cómo no quererlo todo contigo, si cada vez que te veo se me eriza la piel?`,
         fecha: "19/12/2026"
     },
     // PÁGINA 21
     {
-        titulo: "",
-        texto: ``,
+        titulo: "Nunca dudes de lo que vales",
+        texto: `No te falta nada. Eres una gran mujer, una persona maravillosa, trabajadora, hermosa y con un corazón noble. Veo cuánto te esfuerzas cada día y deseo que nunca dudes de lo valiosa que eres.`,
         fecha: "20/12/2026"
     },
     // PÁGINA 21
     {
-        titulo: "",
-        texto: ``,
+        titulo: "Quiero que siempre puedas ser tú",
+        texto: `Ojalá pudieras sentir lo mucho que significas para mí y entender por qué te has convertido en mi persona favorita.
+No eres solamente alguien con quien me gusta hablar o a quien extraño cuando no está; eres la persona con la que quisiera compartir hasta las cosas más sencillas de la vida. Desde que llegaste, mi primer impulso al vivir algo bonito es querer contártelo, y hasta en mis días difíciles pensarte me recuerda que siempre hay motivos para sonreír.
+No te quiero porque seas perfecta, sino porque eres tú. Admiro hasta esos pequeños detalles que quizá tú no notas y quiero que siempre tengas la libertad de mostrarte tal como eres conmigo. Que nunca sientas que debes esconder tus preocupaciones o fingir una sonrisa para sentirte querida. Si algún día la vida te pesa, quiero que encuentres en mí un lugar donde puedas descansar el corazón.
+No te prometo que todo será fácil, pero sí quiero que nunca nos falten las ganas de cuidarnos, comprendernos y tomar nuestra mano incluso en los días complicados.
+Quiero tiempo contigo: para conocerte más, celebrar tus logros, descubrir nuevas razones para enamorarme y construir recuerdos que algún día podamos mirar con una sonrisa.
+Agradezco haber coincidido contigo, porque encontrarte fue una de esas casualidades que terminan cambiándolo todo. Y si pudiera volver a vivir desde el principio, no pediría una vida diferente; pediría volver a encontrarte.
+Porque hay personas que llegan para hacernos felices y otras que, sin darse cuenta, se convierten en una parte de nuestra felicidad que jamás quisiéramos perder.
+Y tú, amor mío, eres esa persona.`,
         fecha: "21/12/2026"
     },
     // PÁGINA 21
     {
-        titulo: "",
-        texto: ``,
+        titulo: "Quiero todo contigo",
+        texto: `O sea, sí quiero manosearte, besuquearte y pegarte contra la pared, pero también quiero mimarte, cuidarte y amarte; saber si ya comiste, cómo estás y qué tal estuvo tu día. Quiero hacerte sentir querida y convertirte en la mujer más feliz del mundo.`,
         fecha: "22/12/2026"
     },
     // PÁGINA 21
     {
-        titulo: "",
-        texto: ``,
+        titulo: "Quiero verte triunfar",
+        texto: `Quiero que todo te salga bien, que rías en voz alta, que cada sueño se te cumpla y que alcances todas tus metas. Quiero verte crecer, cumplir tus propósitos y ganar en la vida. Siempre voy a estar aquí, celebrando cada uno de tus logros.`,
         fecha: "23/12/2026"
     },
     // PÁGINA 21
     {
-        titulo: "",
-        texto: ``,
+        titulo: "Siempre te llevo conmigo",
+        texto: `Hay personas que no necesitan estar cerca para sentirse cerca, porque viven en tu corazón. Tú eres una de ellas y, por eso, aunque no pueda verte, siempre te siento conmigo.`,
         fecha: "24/12/2026"
     },
     // PÁGINA 21
     {
-        titulo: "",
-        texto: ``,
+        titulo: "Te propongo un abrazo",
+        texto: `No sé si hoy te sientes bien, si tuviste un buen día o si hay algo que te preocupa. Tal vez estás cansada, quizá algo te duele por dentro, aunque por fuera sigas sonriendo. Y aunque no siempre hacen falta palabras para entenderlo, sé que hay días en los que el alma también necesita descansar.
+Por eso hoy no vengo a pedirte nada, ni a buscar respuestas. Solo quiero ofrecerte algo sencillo, pero que nace desde lo más sincero de mí: un abrazo.
+Un abrazo que no tenga prisa, que no espere nada a cambio y que no te pida explicaciones. Uno que te haga sentir que no estás sola, que tienes a alguien dispuesto a acompañarte, incluso en silencio.
+Quiero que sepas que conmigo puedes soltar todo aquello que te pesa. Puedes dejar de fingir que estás bien, cerrar los ojos y permitirte un momento de paz. Quiero abrazarte no solo cuando todo vaya bien, sino también cuando el mundo se sienta demasiado pesado.
+Y no me refiero únicamente a rodearte con mis brazos, sino a abrazar también tu alma. Quiero aceptar todo lo que eres: tus miedos, tus inseguridades, tus tristezas y esas partes de ti que no siempre muestras. Porque, si te abrazo, quiero abrazarte completa, sin importar qué tan fuerte o vulnerable te sientas.
+Tal vez no pueda resolver tus problemas ni borrar aquello que te duele, pero sí puedo estar aquí, escucharte y sostenerte un rato para que no tengas que cargar con todo tú sola.
+Quiero que encuentres en mí un refugio donde puedas ser tú misma, sin filtros, sin miedo y sin exigencias. Un lugar donde no tengas que demostrar nada, donde simplemente puedas sentirte tranquila y querida.
+Así que, si algún día te pesa el mundo, si la vida te abruma o simplemente necesitas un momento para respirar, aquí estaré, con el corazón abierto y los brazos dispuestos.
+Te propongo un abrazo que te envuelva incluso cuando no pueda estar cerca; uno que puedas recordar cuando necesites sentirte acompañada. Porque abrazarte no es solo un gesto: es mi manera de decirte, sin tantas palabras, cuánto me importas.`,
         fecha: "25/12/2026"
     },
     // PÁGINA 21
     {
-        titulo: "",
-        texto: ``,
+        titulo: "Un abrazo con el alma",
+        texto: `Te extraño tanto que, a veces, la única forma de sentirte cerca es cerrar mis ojitos por un instante e imaginar que te abrazo con el alma.`,
         fecha: "26/12/2026"
     },
     // PÁGINA 21
     {
-        titulo: "",
-        texto: ``,
+        titulo: "A pesar de cada kilómetro",
+        texto: `A veces quisiera tenerte aquí, poder abrazarte cuando extraño tu voz, mirarte a los ojos mientras te cuento cómo estuvo mi día o simplemente sentir tu mano junto a la mía. Pero, aunque la distancia nos separe por kilómetros, nunca ha podido separar lo que siento por ti.
+Amar a distancia no es fácil. Hay noches de nostalgia, silencios que pesan y momentos en los que quisiera correr hacia ti. Pero, aun así, aquí sigo, eligiéndote cada día, incluso desde lejos.
+Contigo entendí que el amor no siempre consiste en estar cerca físicamente, sino en quedarse, confiar y seguir construyendo sueños juntos, incluso cuando el camino parece difícil.
+Te has convertido en mi lugar seguro, en esa persona que logra calmar mis tormentas aun estando lejos. Y aunque todavía no pueda darte un beso cada noche, puedo ofrecerte mi lealtad, mi tiempo, mis ganas de seguir contigo y este amor que no deja de crecer.
+Dicen que la distancia enfría los sentimientos, pero contigo ha ocurrido todo lo contrario. Cada kilómetro me recuerda cuánto te quiero y cuánto deseo verte sonreír.
+Sé que habrá días difíciles, pero también llegará el día en que ya no existan pantallas ni despedidas, y podamos abrazarnos sin tener que preocuparnos por el tiempo. Cuando eso suceda, espero que podamos mirar atrás y sentir que cada momento de espera valió la pena.
+Porque tú eres mi casualidad favorita, mi persona especial y alguien con quien quiero seguir compartiendo la vida, incluso cuando el camino se ponga difícil. Quiero estar contigo, hoy, mañana y en cada kilómetro que todavía nos separa.`,
         fecha: "27/12/2026"
     },
     // PÁGINA 21
     {
-        titulo: "",
-        texto: ``,
+        titulo: "Quiero que te quedes",
+        texto: `Creo que me aferro tanto a ti porque has sido la persona que realmente ha llegado a mi corazón y ha sacado el lado más bonito de mí. Y ahora que te encontré, lo único que quiero es que te quedes conmigo.`,
         fecha: "28/12/2026"
     },
     // PÁGINA 21
     {
-        titulo: "",
-        texto: ``,
+        titulo: "Un amor bonito y tranquilo",
+        texto: `Sinceramente, yo sí quiero algo bonito, romántico y sano. Quiero un amor tranquilo, de esos que se construyen con paciencia, respeto y cariño; donde los dos nos cuidemos, nos apoyemos y nos alegremos por las pequeñas cosas.
+Un amor en el que podamos ser nosotros mismos, sin miedo a mostrarnos tal como somos. Algo real, donde nos entreguemos el uno al otro, donde nunca falten la confianza, los detalles y esas miradas que pueden decirlo todo sin necesidad de palabras.`,
         fecha: "29/12/2026"
     },
     // PÁGINA 21
     {
-        titulo: "",
-        texto: ``,
+        titulo: "¿Y si nos arriesgamos?",
+        texto: `¿Y si nos arriesgamos y damos lo mejor de nosotros para construir algo bonito? Que no importe lo que piensen los demás, que nos demostremos que podemos crecer, aprender y mejorar juntos. Que lleguemos tan lejos como podamos y que, al mirar atrás, sepamos que valió la pena intentarlo. Porque, al final, lo único que quiero es que seamos felices juntos.`,
         fecha: "30/12/2026"
     },
     // PÁGINA 21
@@ -380,10 +440,7 @@ Gracias por llegar a mi vida y hacerla mucho más bonita. ¡TE AMOOOO, mi osita!
         texto: ``,
         fecha: "31/12/2026"
     },
-
-
 ];
-
 
 /* ==========================================
    ESTADO
