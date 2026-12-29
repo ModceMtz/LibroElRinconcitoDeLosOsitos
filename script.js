@@ -191,181 +191,181 @@ E: El mundo entero.`,
         texto: ``,
         fecha: "1/12/2026"
     },
-        // PÁGINA 21
+    // PÁGINA 21
     {
         titulo: "",
         texto: ``,
         fecha: "2/12/2026"
     },
-        // PÁGINA 21
+    // PÁGINA 21
     {
         titulo: "",
         texto: ``,
         fecha: "3/12/2026"
     },
-        // PÁGINA 21
+    // PÁGINA 21
     {
         titulo: "",
         texto: ``,
         fecha: "4/12/2026"
     },
-        // PÁGINA 21
+    // PÁGINA 21
     {
         titulo: "",
         texto: ``,
         fecha: "5/12/2026"
     },
-        // PÁGINA 21
+    // PÁGINA 21
     {
         titulo: "",
         texto: ``,
         fecha: "6/12/2026"
     },
-        // PÁGINA 21
+    // PÁGINA 21
     {
         titulo: "",
         texto: ``,
         fecha: "7/12/2026"
     },
-        // PÁGINA 21
+    // PÁGINA 21
     {
         titulo: "",
         texto: ``,
         fecha: "8/12/2026"
     },
-        // PÁGINA 21
+    // PÁGINA 21
     {
         titulo: "",
         texto: ``,
         fecha: "9/12/2026"
     },
-        // PÁGINA 21
+    // PÁGINA 21
     {
         titulo: "",
         texto: ``,
         fecha: "10/12/2026"
     },
-        // PÁGINA 21
+    // PÁGINA 21
     {
         titulo: "",
         texto: ``,
         fecha: "11/12/2026"
     },
-        // PÁGINA 21
+    // PÁGINA 21
     {
         titulo: "",
         texto: ``,
         fecha: "12/12/2026"
     },
-        // PÁGINA 21
+    // PÁGINA 21
     {
         titulo: "",
         texto: ``,
         fecha: "13/12/2026"
     },
-        // PÁGINA 21
+    // PÁGINA 21
     {
         titulo: "",
         texto: ``,
         fecha: "14/12/2026"
     },
-        // PÁGINA 21
+    // PÁGINA 21
     {
         titulo: "",
         texto: ``,
         fecha: "15/12/2026"
     },
-        // PÁGINA 21
+    // PÁGINA 21
     {
         titulo: "",
         texto: ``,
         fecha: "16/12/2026"
     },
-        // PÁGINA 21
+    // PÁGINA 21
     {
         titulo: "",
         texto: ``,
         fecha: "17/12/2026"
     },
-        // PÁGINA 21
+    // PÁGINA 21
     {
         titulo: "",
         texto: ``,
         fecha: "18/12/2026"
     },
-        // PÁGINA 21
+    // PÁGINA 21
     {
         titulo: "",
         texto: ``,
         fecha: "19/12/2026"
     },
-        // PÁGINA 21
+    // PÁGINA 21
     {
         titulo: "",
         texto: ``,
         fecha: "20/12/2026"
     },
-        // PÁGINA 21
+    // PÁGINA 21
     {
         titulo: "",
         texto: ``,
         fecha: "21/12/2026"
     },
-        // PÁGINA 21
+    // PÁGINA 21
     {
         titulo: "",
         texto: ``,
         fecha: "22/12/2026"
     },
-        // PÁGINA 21
+    // PÁGINA 21
     {
         titulo: "",
         texto: ``,
         fecha: "23/12/2026"
     },
-        // PÁGINA 21
+    // PÁGINA 21
     {
         titulo: "",
         texto: ``,
         fecha: "24/12/2026"
     },
-        // PÁGINA 21
+    // PÁGINA 21
     {
         titulo: "",
         texto: ``,
         fecha: "25/12/2026"
     },
-        // PÁGINA 21
+    // PÁGINA 21
     {
         titulo: "",
         texto: ``,
         fecha: "26/12/2026"
     },
-        // PÁGINA 21
+    // PÁGINA 21
     {
         titulo: "",
         texto: ``,
         fecha: "27/12/2026"
     },
-        // PÁGINA 21
+    // PÁGINA 21
     {
         titulo: "",
         texto: ``,
         fecha: "28/12/2026"
     },
-        // PÁGINA 21
+    // PÁGINA 21
     {
         titulo: "",
         texto: ``,
         fecha: "29/12/2026"
     },
-        // PÁGINA 21
+    // PÁGINA 21
     {
         titulo: "",
         texto: ``,
         fecha: "30/12/2026"
     },
-        // PÁGINA 21
+    // PÁGINA 21
     {
         titulo: "",
         texto: ``,
@@ -798,20 +798,30 @@ function contenidoPaginaMovil(indice) {
     const contenedor = document.createElement("div");
     contenedor.className = "pagina-movil-contenido";
 
+    // FECHA
+    const fecha = document.createElement("div");
+    fecha.className = "fecha-movil";
+    fecha.textContent = pagina?.fecha || "";
+
+    // TÍTULO
     const titulo = document.createElement("h2");
     titulo.textContent = pagina?.titulo || "";
 
+    // ADORNO
     const adorno = document.createElement("p");
     adorno.textContent = "✦ ❦ ✦";
 
+    // TEXTO
     const texto = document.createElement("p");
     texto.textContent = pagina?.texto || "";
 
+    // NÚMERO DE PÁGINA
     const numero = document.createElement("div");
     numero.className = "numero-movil";
     numero.textContent = `Página ${indice}`;
 
     contenedor.append(
+        fecha,
         titulo,
         adorno,
         texto,
